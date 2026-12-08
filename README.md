@@ -4,7 +4,6 @@
 <p align="center">
   <a href="https://akshaychandrola.github.io">Portfolio</a> ·
   <a href="https://www.linkedin.com/in/akshay-chandrola/">LinkedIn</a> ·
-  <a href="mailto:akshay.chandrola@gmail.com">Email</a>
 </p>
 
 ## About
@@ -35,5 +34,4 @@ More project details and certificates are available on my [portfolio website](ht
 
 - **Portfolio:** [akshaychandrola.github.io](https://akshaychandrola.github.io)
 - **LinkedIn:** [linkedin.com/in/akshay-chandrola](https://www.linkedin.com/in/akshay-chandrola/)
-- **Email:** [akshay.chandrola@gmail.com](mailto:akshay.chandrola@gmail.com)
-- **Location:** Magdeburg, Germany
+

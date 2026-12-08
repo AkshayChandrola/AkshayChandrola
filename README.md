@@ -3,7 +3,7 @@
 
 <p align="center">
   <a href="https://akshaychandrola.github.io">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/akshay-chandrola/">LinkedIn</a> ·
+  <a href="https://www.linkedin.com/in/akshay-chandrola/">LinkedIn</a> 
 </p>
 
 ## About
